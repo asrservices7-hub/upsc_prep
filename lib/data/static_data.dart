@@ -321,564 +321,564 @@ class StaticData {
 
   static const List<Map<String, String>> currentAffairs = [
     {
-      'title': 'Programme to mark 99th year of Manusmriti burning in Kalaburagi on December 25',
+      'title': 'Parliament Winter Session LIVE: Congress leaders, including Rahul Gandhi, demand discussion on rights of Scheduled Tribes communities',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti',
-      'source_url': 'https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Opposition demands discussion on tribal rights, SIR; Government says Opposition raised over 50 issues during an all-party meeting but it would be impossible to accommodate all of them as the session was short and the government had also listed legislative business',
+      'source_url': 'https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece'
     },
     {
-      'title': 'West Bengal mine explosion LIVE: 34 of 42 bodies recovered; rescue teams reach areas where more workers likely trapped',
+      'title': 'PM Modi takes a swipe at Opposition, calls them ‘Naraaz Fufas’ in Winter Session address',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Search operations are underway to locate the remaining trapped workers, while efforts are continuing to retrieve the eight bodies already located inside the mine',
-      'source_url': 'https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'The Prime Minister urged MPs to treat the Winter Session as an opportunity as well as a responsibility and contribute constructively to parliamentary proceedings',
+      'source_url': 'https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece'
     },
     {
-      'title': 'Film producer Ravindhar among three arrested in ₹8.84-crore Puducherry Dental College cyber fraud',
+      'title': 'Midthur Tahsildar suspended for dereliction of duty',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Ravindhar Chandrasekaran had allegedly arranged bank accounts for the cybercrime syndicate in exchange for a commission, police said',
-      'source_url': 'https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Suspension is part of disciplinary proceedings and will remain in effect until the completion of further inquiry, says an official press release; Midthur ranked as the worst-performing mandal in Andhra Pradesh in the ‘Public Perception Assessment’ of revenue services',
+      'source_url': 'https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece'
     },
     {
-      'title': 'Human-elephant conflicts have affected 9.9% of Wayanad, says study',
+      'title': 'Keralam pharmacists call for ICMR research centre to strengthen research',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The study found that elephant-related risks were concentrated mainly in eastern Wayanad, while wild boar conflict was spread across several parts of the district. Monkey-related conflict was more likely in the north-western region, while the risk of encounters with tigers and leopards was higher along the eastern forest fringes',
-      'source_url': 'https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Centre essential for research into emerging diseases, drug development and other areas of medical science, says pharmacists forum',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/kppa-seeks-icmr-research-centre-in-keralam/article71838486.ece'
     },
     {
-      'title': 'Could bring down J&K government in 10 minutes: BJP; do it today, dares Deputy CM',
+      'title': 'Lakshadweep cargo row: Administration denies restrictions on uru movement',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Won’t take much time to bring down govt., but we have no need or intent, says LoP a day after CM accused him of trying to destabilise govt. in wake of L-G move to nominate 5 persons to Assembly',
-      'source_url': 'https://www.thehindu.com/news/national/jammu-and-kashmir/could-bring-down-jk-government-in-10-minutes-bjp-do-it-today-dares-deputy-cm/article71831654.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'In an official communication issued in Kozhikode on Sunday (December 20, 2026), the Lakshadweep administration clarified that there was no ban or blanket restriction on the movement of urus or the transportation of essential supplies to the islands.',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/lakshadweep-cargo-row-administration-denies-restrictions-on-uru-movement/article71838929.ece'
     },
     {
-      'title': 'Nine-year-old girl killed after being assaulted by drunk man in Gurugram; accused arrested',
+      'title': 'BJP National Executive adopts 10 resolutions to take welfare to the last person',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said',
-      'source_url': 'https://www.thehindu.com/news/national/haryana/nine-year-old-girl-killed-after-being-assaulted-by-drunk-man-in-gurugram-accused-arrested/article71834114.ece'
-    },
-    {
-      'title': 'Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators',
-      'source_url': 'https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece'
-    },
-    {
-      'title': 'Delhi feels the chill as mercury dips 2 notches to 6.2 degree Celsius',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://www.thehindu.com/news/cities/Delhi/delhi-feels-the-chill-as-mercury-dips-2-notches-to-62-degree-celsius/article71834104.ece'
+      'source_url': 'https://www.thehindu.com/news/national/andhra-pradesh/bjp-national-executive-adopts-10-resolutions-to-take-welfare-to-the-last-person/article71838573.ece'
     },
     {
-      'title': 'BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns',
+      'title': 'Residents jump from Gurugram high-rise as fire engulfs ILD Greens Society, several feared trapped',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The BMC has warned of strict action against those found violating the directives',
-      'source_url': 'https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Fire breaks out on 16th floor of Sector 37 residential tower; woman who jumped to escape shifted to hospital as firefighters launch rescue operation',
+      'source_url': 'https://www.thehindu.com/news/national/haryana/gurugram-high-rise-building-ild-greens-society-fire-death-december-21-2026/article71840103.ece'
     },
     {
-      'title': 'How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam',
+      'title': '2026 witnessed a seismic change in Tamil Nadu politics',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam',
-      'source_url': 'https://www.thehindu.com/news/national/kerala/how-rsp-is-riding-electoral-comeback-and-left-discontent-in-a-bid-to-broaden-its-base-in-keralam/article71830382.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'The biggest surprise of the year was in the field of electoral politics where the TVK emerged as a giant killer',
+      'source_url': 'https://www.thehindu.com/news/national/tamil-nadu/2026-witnessed-a-seismic-change-in-tamil-nadu-politics/article71840068.ece'
     },
     {
-      'title': 'With new lists, SP signals broader caste outreach in election-bound U.P.',
+      'title': 'Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities',
-      'source_url': 'https://www.thehindu.com/news/national/uttar-pradesh/with-new-lists-sp-signal-broader-caste-outreach-in-election-bound-up/article71832292.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'While at Mumbai conference, Amit Shah called for three Ds, Detect, Delete, Deport, at the TPUSA Phoenix conference, U.S. Secretary of War Pete Hegseth suggested a four-B prescription: Bible, Babies, Border, Bullet',
+      'source_url': 'https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece'
     },
     {
-      'title': 'Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer',
+      'title': 'Two fishermen from Nagapattinam go missing mid-sea',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The issue was also taken up by the party\'s media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"',
-      'source_url': 'https://www.thehindu.com/news/national/rahul-gandhi-claims-pm-modi-wore-calf-leather-shoes-during-foreign-trip-asks-mohan-bhagwat-to-answer/article71830794.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'They were thrown into the turbulent waters due to rough sea conditions on Sunday night while returning to shore after fishing onboard their fibre boat',
+      'source_url': 'https://www.thehindu.com/news/national/tamil-nadu/two-fishermen-from-nagapattinam-go-missing-mid-sea/article71839995.ece'
     },
     {
-      'title': 'A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister',
+      'title': 'Coach of Mangaluru Junction-CSMT Express derails on Konkan Railway route; no casualty',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26',
-      'source_url': 'https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Porters helped around 300 passengers board the Madgaon Junction-Lokmanya Tilak Terminus Express (11100) by placing passengers in seats without occupants and transferring luggage',
+      'source_url': 'https://www.thehindu.com/news/cities/Mangalore/coach-of-mangaluru-junction-csmt-express-derails-on-konkan-railway-route-no-casualties/article71837733.ece'
     },
     {
-      'title': 'Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat',
+      'title': 'Training programme on scientific groundwater management in Kalaburagi',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’',
-      'source_url': 'https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'The participants stressed on the need for greater institutional awareness, effective co-ordination among government departments, and collaboration between scientists, academicians and other stakeholders to ensure sustainable groundwater management',
+      'source_url': 'https://www.thehindu.com/news/national/karnataka/training-programme-on-scientific-groundwater-management-in-kalaburagi/article71837941.ece'
     },
     {
-      'title': 'Resolutions on trade deals, women’s reservation to be tabled at BJP national executive meet',
+      'title': 'Yogi Adityanath invokes Charan Singh, Vajpayee on farmer welfare, highlights Govt schemes',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal',
-      'source_url': 'https://www.thehindu.com/news/national/resolutions-on-trade-deals-womens-reservation-to-be-tabled-at-bjp-national-executive-meet/article71831589.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Referring to their birth anniversaries later this week, he said December 23 is observed as National Farmers\' Day in honour of Charan Singh, while December 25 is celebrated as Good Governance Day to mark Vajpayee\'s birth anniversary',
+      'source_url': 'https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-invokes-charan-singh-vajpayee-on-farmer-welfare-highlights-govt-schemes/article71840038.ece'
     },
     {
-      'title': 'AIADMK will rely on its traditional strength in Perundurai, Ambasamudram to meet adversaries’ challenge',
+      'title': 'Trial and error',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK',
-      'source_url': 'https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece'
+      'date': 'Dec 21, 2026',
+      'summary': 'Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA ...',
+      'source_url': 'https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece'
     },
     {
-      'title': 'Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister',
+      'title': 'Six Air India Express flights cancelled at Srinagar airport due to weather',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
+      'summary': 'The airport authorities advised the passengers to check their flight status and contact Air India Express for rebooking or further assistance before commencing their journey to the airport',
+      'source_url': 'https://www.thehindu.com/news/national/jammu-and-kashmir/six-air-india-express-flights-cancelled-at-srinagar-airport-due-to-weather/article71840025.ece'
+    },
+    {
+      'title': 'West Bengal coal mine blast: One more body recovered, death toll remains 42',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'The total number of bodies recovered is 36, while search and recovery operations continue with the active support of the Army and NDRF',
+      'source_url': 'https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece'
+    },
+    {
+      'title': 'Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers',
+      'source_url': 'https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece'
+    },
+    {
+      'title': 'Months after SIR, students in Bengaluru who handled data entry work await remuneration',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the entries to AEROs for further processing',
+      'source_url': 'https://www.thehindu.com/news/cities/bangalore/months-after-sir-students-in-bengaluru-who-handled-data-entry-work-await-remuneration/article71837795.ece'
+    },
+    {
+      'title': 'MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents',
+      'source_url': 'https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece'
+    },
+    {
+      'title': 'FIR against Sonia Gandhi based on conjecture, not evidence: Congress',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced',
+      'source_url': 'https://www.thehindu.com/news/national/fir-against-sonia-gandhi-congress-press-conference-voter-list-row-on-december-20-2026/article71837699.ece'
+    },
+    {
+      'title': 'India at historic juncture with women’s reservation and trade deals: PM Modi',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': '‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years',
+      'source_url': 'https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece'
+    },
+    {
+      'title': 'Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT-Madras on December 22',
+      'source_url': 'https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece'
+    },
+    {
+      'title': 'Efforts initiated to strengthen air cargo infrastructure in Coimbatore',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'For the benefit of industries across Coimbatore, Tiruppur, Erode, the Nilgiris and Karur districts, there is a need to develop Coimbatore International Airport as a major regional air cargo gateway for South India, complementing the established hubs in Chennai and Bengaluru',
+      'source_url': 'https://www.thehindu.com/news/cities/Coimbatore/efforts-initiated-to-strengthen-air-cargo-infrastructure-in-coimbatore/article71839040.ece'
+    },
+    {
+      'title': 'Kochi Water Metro steps up services for Christmas–New Year rush',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'The highest number of services will operate from the High Court hub',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/kochi-water-metro-steps-up-services-for-christmasnew-year-rush/article71839121.ece'
+    },
+    {
+      'title': 'AMPRS develops plant-based mosquito-repellent cream',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece'
+    },
+    {
+      'title': 'Haryana Congress holds women’s empowerment, leadership training camp',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign',
+      'source_url': 'https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece'
+    },
+    {
+      'title': 'Cochin Carnival celebrations kick off',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece'
+    },
+    {
+      'title': 'Tourism stakeholders flag delay in renovating Chinese fishing nets on Fort Kochi beachfront',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Garbage and debris occupy much of Fort Kochi beachfront as the peak tourist season sets in',
+      'source_url': 'https://www.thehindu.com/news/national/kerala/tourism-stakeholders-flag-delay-in-renovating-chinese-fishing-nets-on-fort-kochi-beachfront/article71838638.ece'
+    },
+    {
+      'title': 'Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present location.',
+      'source_url': 'https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece'
+    },
+    {
+      'title': 'Karnataka Legislature’s special session set to adopt resolution against delimitation',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.',
+      'source_url': 'https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece'
+    },
+    {
+      'title': 'Quote of the day by Thomas Edison: \"Opportunity is missed by most people…\"',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece'
+      'source_url': 'https://timesofindia.indiatimes.com/science/quote-of-the-day-by-thomas-edison-opportunity-is-missed-by-most-people-because-it-is-a-reminder-that-success-often-begins-with-effort/articleshow/136911537.cms'
     },
     {
-      'title': 'Oocyte donation case: Police probe hotel stays, ₹61.83-crore investment and financial transactions',
+      'title': 'Dead platypus sent to Churchill as wartime gift to ease diplomatic tensions',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused',
-      'source_url': 'https://www.thehindu.com/news/national/telangana/oocyte-donation-case-police-probe-hotel-stays-6183-crore-investment-and-financial-transactions/article71832454.ece'
-    },
-    {
-      'title': 'Clinical Establishments Bill passed in Maharashtra Assembly',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani',
-      'source_url': 'https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece'
-    },
-    {
-      'title': 'Govt. to bring Bill to raise FDI limit in public sector banks',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Congress calls it ‘prelude to privatisation’; party to oppose banking Bill, raise the issue of Chhattisgarh tribal protests, SIR, and inflation during the Winter Session that starts on Monday; govt. to table six other Bills',
-      'source_url': 'https://www.thehindu.com/business/Economy/govt-to-bring-bill-to-raise-fdi-limit-in-public-sector-banks/article71831540.ece'
-    },
-    {
-      'title': 'IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife',
-      'source_url': 'https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece'
-    },
-    {
-      'title': 'Will detect, deport every infiltrator from country, delete their names from voter lists: Amit Shah',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Addressing the World Hindu Congress in Mumbai, Amit Shah said foreign nationals should not be allowed to influence the country\'s democratic process by figuring in the voter lists',
-      'source_url': 'https://www.thehindu.com/news/national/will-detect-deport-every-infiltrator-from-country-delete-their-names-from-voter-lists-amit-shah/article71832805.ece'
-    },
-    {
-      'title': 'Lokayukta police arrest two for taking bribes from Home Guards in Kalaburagi district',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Bribes were allegedly sought for assigning monthly duties',
-      'source_url': 'https://www.thehindu.com/news/national/karnataka/lokayukta-police-arrest-two-for-taking-bribes-from-home-guards-in-kalaburagi-district/article71831871.ece'
-    },
-    {
-      'title': 'After declaring Maharashtra ‘free of armed Maoism’, CM Fadnavis sets sights on drug-free State',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'A special task force comprising 346 officers and personnel has been constituted to tackle drug trafficking; officials engaged in the campaign will receive 30% additional pay',
-      'source_url': 'https://www.thehindu.com/news/national/maharashtra/after-declaring-maharashtra-free-of-armed-maoism-cm-fadnavis-sets-sights-on-drug-free-state/article71832562.ece'
-    },
-    {
-      'title': 'Nagaland expects Centre’s response on RIIN by mid-January: Minister Kenye',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The Minister also reiterated the State’s demand for increasing its representation in Parliament, saying the State would strongly press the Centre for additional seats',
-      'source_url': 'https://www.thehindu.com/news/national/nagaland/nagaland-expects-centres-response-on-riin-by-mid-january-minister-kenye/article71833949.ece'
-    },
-    {
-      'title': 'Sonal Shah launches CISF welfare association’s website, distributes financial assistance to children with disabilities',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Ms. Shah distributed financial assistance certificates and assistive devices to children with disabilities from families of CISF personnel',
-      'source_url': 'https://www.thehindu.com/news/national/sonal-shah-launches-cisf-welfare-associations-website-distributes-financial-assistance-to-children-with-disabilities/article71832567.ece'
-    },
-    {
-      'title': 'Ambedkar Phule ideas not confined to portraits and books in Telangana’s PACKPET',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The Phule, Ambedkar Centre for Philosophical and English Training, popularly known as PACKPET, at Tellapur in Sangareddy disttrict is an unusual institution that seeks to combine education with social transformation',
-      'source_url': 'https://www.thehindu.com/news/national/telangana/ambedkar-phule-ideas-not-confined-to-portraits-and-books-here/article71832207.ece'
-    },
-    {
-      'title': 'Poor planning results in Moula Ali HB Colony MMTS station falling into decay as trains pass by',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The Sanathnagar-Moula Ali project was originally intended to double and electrify an old freight chord line so that goods and long-distance trains could bypass the congested Secunderabad junction. It was subsequently included in MMTS Phase-II, and a few stations were built without adequately assessing local commuter needs',
-      'source_url': 'https://www.thehindu.com/news/national/telangana/poor-planning-results-in-moula-ali-hb-colony-mmts-station-falling-into-decay-as-trains-pass-by/article71830937.ece'
-    },
-    {
-      'title': 'Uncle, nephew among three shot dead in Bihar’s Vaishali, gang rivalry suspected',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Police recovered several empty cartridges from the spot, indicating that multiple rounds were fired during the incident',
-      'source_url': 'https://www.thehindu.com/news/national/bihar/uncle-nephew-among-three-shot-dead-in-bihars-vaishali/article71833936.ece'
-    },
-    {
-      'title': 'Two Indian companies, their three officials target of U.S. Iran-related sanctions',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast',
-      'source_url': 'https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece'
-    },
-    {
-      'title': 'AI to direct planes, humans to step in during emergencies? FAA\'s big automation push',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms'
+      'source_url': 'https://timesofindia.indiatimes.com/world/rest-of-world/a-dead-platypus-was-sent-to-winston-churchill-as-a-gift-during-world-war-ii-the-unusual-australian-animal-became-part-of-an-effort-to-ease-tensions-between-britain-and-australia/articleshow/136911344.cms'
     },
     {
-      'title': 'Australian council ordered to pay A\$2.36 million to manager after fake racist email ruined her career; appeals court upholds damages',
+      'title': 'Divers leave ancient Caribbean turtle-shaped bowl untouched; Florida researchers help preserve it',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
+      'summary': 'Divers Mark Parrish and John Garvin discovered a pottery vessel in a submerged cave in the Turks and Caicos and photographed it without disturbing it. Museum officials and archaeologists arranged its recovery in January 2020. After pandemic delays, conservators removed salts from the clay, dried and reassembled the vessel. Its turtle shape and clay...',
+      'source_url': 'https://timesofindia.indiatimes.com/science/archaeology/two-divers-photographed-a-broken-clay-bowl-in-a-caribbean-cave-and-left-it-untouched-florida-researchers-have-now-helped-preserve-a-rare-turtle-shaped-vessel-possibly-brought-to-the-islands-1300-years-ago/articleshow/136889811.cms'
+    },
+    {
+      'title': 'From coal miner\'s son to philanthropist: Businessman pledges \$50 million for cancer research',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
+      'summary': 'George and Kathleen Karpus donated \$50 million to establish a cancer research centre at the University of Rochester. The centre will unite scientists, doctors and experts to turn discoveries into treatments and involve more patients in research. Connecting River and Health Sciences campuses, it will strengthen recruitment and cross-field collaborat...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-new-york-businessman-whose-father-worked-in-a-coal-mine-and-mother-in-a-factory-founded-an-investment-firm-in-1986-he-and-his-wife-have-now-pledged-50-million-to-build-a-cancer-research-centre/articleshow/136892181.cms'
+    },
+    {
+      'title': 'Quote of the day by Denzel Washington: \"At the end of the day, it\'s not about what you have or even what you\'ve accomplished. It\'s about…\"',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/australia/an-australian-council-manager-became-unable-to-work-after-a-fabricated-email-portraying-her-as-racist-was-tabled-in-parliament-in-2017-appeals-judges-have-now-upheld-her-a2-36-million-damages-award/articleshow/136838252.cms'
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-denzel-washington-at-the-end-of-the-day-its-not-about-what-you-have-or-even-what-youve-accomplished-its-about-the-life-lesson-on-giving-back-and-making-a-difference/articleshow/136911108.cms'
     },
     {
-      'title': '‘Need transparency’: Republican-led Oklahoma sues Trump administration over Epstein files',
+      'title': 'Staff at an Oxfam bookshop in Wales found a 300-year-old book at the bottom of a donation box',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
+      'summary': 'A Cardiff Oxfam bookshop uncovered a rare 1723 Freemasonry volume in a dusty donation box. Written by James Anderson, it was spotted by manager Diana Wood, who noticed its leather binding and hand-bound pages. Sold at auction for £8,450, the book’s proceeds will support Oxfam’s work against poverty and injustice worldwide. Published six years after...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/uk/staff-at-an-oxfam-bookshop-in-wales-found-a-300-year-old-book-on-freemasonry-at-the-bottom-of-a-mouldy-dusty-donation-box-one-of-the-earliest-printed-works-on-the-subject-it-has-now-sold-for-8450/articleshow/136894057.cms'
+    },
+    {
+      'title': 'Quote of the day by Barack Obama: \"We need to show our kids that you\'re not strong by putting other people down — you\'re strong by...\"',
+      'category': 'National News',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/need-transparency-republican-led-oklahoma-first-to-sue-trump-administration-over-epstein-files/articleshow/136867541.cms'
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-barack-obama-youre-not-strong-by-putting-other-people-down-youre-strong-by-the-lesson-about-kindness-empathy-and-fatherhood/articleshow/136909960.cms'
     },
     {
-      'title': 'All flights grounded at Los Angeles airport after radar glitch',
+      'title': 'Malaysia headed for snap polls? Key ally \'loses confidence\' in PM Anwar, pulls support',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
+      'date': 'Dec 21, 2026',
       'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/all-flights-grounded-at-los-angeles-airport-after-radar-glitch/articleshow/136867341.cms'
+      'source_url': 'https://timesofindia.indiatimes.com/world/rest-of-world/malaysia-headed-for-snap-polls-key-ally-loses-confidence-in-pm-anwar-withdraws-support-days-after-his-claim-of-plot-to-topple-govt/articleshow/136908783.cms'
     },
     {
-      'title': 'Around 20 Georgia neighbours decorated their yards to cheer up a boy undergoing cancer treatment last Christmas; this year, the number has grown to about 60, with 14-foot reindeer around the neighbourhood',
+      'title': '\'Issue yet to be discussed with US\': South Korea on Trump\'s troop withdrawal threat',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'What began with Santiago Salazar and 20 Brookhaven households has grown into a neighbourhood Christmas tradition: matching inflatable reindeer for nine-year-old Gordy. Nearly 60 homes joined the gesture while he continued cancer treatment after remission. His mother says the display reminds him he is not facing the journey alone. Treatment is expec...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/around-20-georgia-neighbours-decorated-their-yards-to-cheer-up-a-boy-undergoing-cancer-treatment-last-christmas-this-year-the-number-has-grown-to-about-60-with-14-foot-reindeer-around-the-neighbourhood/articleshow/136846712.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'South Korea\'s defence ministry said talks about reducing or withdrawing US troops had not started, and the matter was not raised in recent consultations, including last week\'s meeting between the two defence ministers. US President Donald Trump floated a possible withdrawal to President Lee Jae Myung in Florida, linking the U.S. presence to trade i...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/rest-of-world/issue-yet-to-be-discussed-with-us-south-korea-on-trumps-troop-withdrawal-threat-over-trade-deficit/articleshow/136907993.cms'
     },
     {
-      'title': 'Indian-origin Wharton graduate and wife fund AI research, create permanent leadership post at alma mater',
+      'title': 'Brothers\' \$300,000 Blue Mountains house dispute ends in court-ordered sale after 21 years',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Vivek and Sarika Bantwal have strengthened Wharton’s artificial intelligence and analytics initiative with a new gift. It establishes a permanently funded vice deanship and a research fund for emerging projects. Eric T. Bradlow becomes the inaugural holder of the Bantwal Family vice deanship. The initiative encompasses eight research centres, more ...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/an-indian-origin-wharton-graduate-who-finished-college-in-1999-has-joined-his-wife-in-funding-ai-research-at-his-former-us-university-their-latest-gift-creates-a-permanent-leadership-post-bearing-their-family-name/articleshow/136828132.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'A New South Wales court has ordered a Katoomba house sold, ending a 21-year dispute. The Carney brothers bought it in 2005 to renovate and sell for profit. Graham lived there as disagreements grew over mortgage payments and a five-year sale agreement. A judge rejected his bid for greater equity, finding his contributions reflected rent-free occupan...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/australia/two-brothers-bought-a-blue-mountains-house-for-300000-in-2005-planning-to-renovate-and-sell-21-years-later-a-judge-has-ordered-it-sold-after-the-brother-living-there-rent-free-kept-refusing/articleshow/136895507.cms'
     },
     {
-      'title': '29-year-old Indian-origin chef documents 1,000 Tamil recipes before opening Brooklyn restaurant',
+      'title': 'A 98-year-old British man who was evacuated as a child in the Second World War has become the first Guinness record holder for the oldest man to do 25 press-ups in a row, and says it was easy',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Rasika Venkatesa spent 2024 traveling through 25 Tamil Nadu towns, documenting more than 1,000 recipes. In 2026, after 30 pop-ups, she opened Mythily in Brooklyn, naming it for her grandmother. Its menu features recipes and techniques shared by cooks, farmers and fishermen across Tamil Nadu. With experience at Mourad and The French Laundry and a To...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/an-indian-origin-chef-travelled-through-25-towns-in-tamil-nadu-to-document-over-1000-recipes-and-cooking-techniques-at-29-rasika-venkatesa-runs-a-brooklyn-restaurant-named-after-her-grandmother/articleshow/136827384.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'At 98, Bill Kober completed 25 consecutive press-ups in Suffolk on November 25, 2026, earning a Guinness record as the oldest person to do so. Guinness learned about his routine through BBC Suffolk. The former engineer kept fit with regular press-ups and walks into town. Evacuated to the Cotswolds during World War II at age 11, Kober said the chall...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/uk/a-98-year-old-british-man-who-was-evacuated-as-a-child-in-the-second-world-war-has-become-the-first-guinness-record-holder-for-the-oldest-man-to-do-25-press-ups-in-a-row-and-says-it-was-easy/articleshow/136893951.cms'
     },
     {
-      'title': '\'We\'ll have to leave\': Trump stuns South Korean prez with troop pullout threat',
+      'title': '1984 will split mother\'s estate equally; 40 years on, judge appoints daughter to sell C\$2.3m house',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/pay-for-your-own-military-trump-threatens-south-korea-troop-pullout-says-to-meet-kim-in-2027/articleshow/136866779.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'After months of probate delays and disputes over their mother’s estate, a British Columbia judge appointed Rita Vantol as a limited special administrator to sell the Vancouver home. The siblings inherited equally under a 1984 will, but maintenance costs and dwindling estate funds added pressure, alongside vacancy taxes projected to top C\$93,000 in ...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/canada/a-canadian-mother-left-a-will-in-1984-dividing-her-estate-equally-between-her-children-more-than-40-years-later-a-judge-has-appointed-her-daughter-to-handle-the-sale-of-a-home-assessed-at-over-c2-3-million/articleshow/136891860.cms'
     },
     {
-      'title': '\'Climbed the ladder, then kicked it away\': Nikki Haley’s son Nalin faces backlash as he says he does not support legal immigration either',
+      'title': 'What happened to Twitch VTuber ChaChaYourVmom? Content creator reveals her face following alleged blackmail',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/climbed-the-ladder-then-kicked-it-away-nikki-haleys-son-nalin-faces-backlash-as-he-says-he-does-not-support-legal-immigration-either/articleshow/136862963.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'After an acquaintance allegedly threatened to expose school photos unless she paid, ChaCha revealed her face on X. She said the person found her content and used pictures from her school years to demand money. Although she had planned to remain anonymous for seven or eight years, she said the matter was handled. ChaCha thanked supporters, urged fan...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us-streamers/what-forced-vtuber-chacha-to-change-her-face-reveal-plans-streamer-opens-up-about-alleged-blackmail/articleshow/136904870.cms'
     },
     {
-      'title': '‘11 years in US, packed life into 4 suitcases’: Indian techie with approved I-140 returns home after layoff, sells car at loss as 60-day H-1B clock runs out',
+      'title': 'What happened to Kick streamer Blame? Content creator announces his exit from IRL streaming',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/11-years-in-us-packed-life-into-4-suitcases-indian-techie-with-approved-i-140-returns-home-after-layoff-sells-car-at-loss-as-60-day-h-1b-clock-runs-out/articleshow/136862880.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'Blame said he is quitting IRL streaming because he has lost interest in the content viewers favor. His audience preferred fights, while car, motorcycle, and travel videos drew fewer views. He added that filming constantly made friendships and relationships difficult to build. Stake’s U.S. shutdown also cut his daily earnings from about \$3,000 to ro...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us-streamers/what-happened-to-kick-streamer-blame-content-creator-announces-his-exit-from-irl-streaming/articleshow/136904646.cms'
     },
     {
-      'title': 'Sara Gonzales drops new investigation on H-1B scam, names Indian politician Kandi Srinivasa Reddy as mastermind',
+      'title': 'Two Maine sisters took a hotel-promoted coastal trail in 2022; one fell to her death, but the hotel was not liable',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': '',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/sara-gonzales-drops-new-investigation-on-h-1b-scam-names-indian-politician-kandi-srinivasa-reddy-as-mastermind/articleshow/136862128.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'Maine’s Supreme Judicial Court has ruled that an inn was not responsible for a guest who died after falling from a cliff while hiking with her sister. Ramona Gowens’s estate argued that the hotel’s promotional materials and trail maps should have warned of hazards. But the court noted that the inn neither owned nor managed the association-maintaine...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/two-sisters-visiting-maine-took-a-coastal-trail-promoted-by-their-hotel-in-2022-where-one-fell-to-her-death-the-states-highest-court-has-now-ruled-the-hotel-was-not-liable-because-it-did-not-control-the-trail/articleshow/136889295.cms'
     },
     {
-      'title': 'Michigan woman lost property over unpaid taxes in 2014; court overturns order to return surplus',
+      'title': 'US Senate passes sweeping bill to tighten chip exports to China amid Nvidia scrutiny',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'After Yvonne Bunton fell behind on \$17,801.57 in taxes, interest, penalties and fees, Michigan took her property in 2014. Its later auction generated \$91,448.43 above the debt, which the state kept. Although courts later recognized former owners’ rights to surplus proceeds and lawmakers created a recovery process, Bunton applied in 2025. The appeal...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-michigan-woman-lost-her-property-over-17801-in-unpaid-taxes-and-related-charges-in-2014-the-sale-left-91448-after-the-debt-was-covered-but-a-court-has-now-overturned-an-order-to-return-the-money-to-her/articleshow/136821183.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'A new Senate-approved package aims to curb China’s access to advanced chips by tightening export oversight and urging US allies to restrict sales of semiconductor-making equipment. The legislation calls for shipment tracking and covers Dutch ASML’s DUV lithography machines. The House is expected to vote Monday, while lawmakers weigh concerns about ...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/us-senate-passes-sweeping-bill-to-tighten-chip-exports-to-china-amid-nvidia-scrutiny/articleshow/136906971.cms'
     },
     {
-      'title': 'Harvard scientists say Americans already eat more protein than they need but only 6% get enough fibre',
+      'title': 'Washington man buys used truck, dealer called burn smell \'nothing to worry about; engine fails',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Protein is appearing in more foods, but adding it does not automatically make ultra-processed products nutritious. Harvard researchers say most Americans already get enough, and varied plant-based diets can supply essential amino acids. Studies link plant protein with muscle building and lower mortality, while some meat intake may carry health risk...',
-      'source_url': 'https://timesofindia.indiatimes.com/science/discovery/harvard-scientists-say-americans-already-eat-more-protein-than-they-need-with-men-averaging-90-to-100-g-a-day-while-only-6-get-enough-fibre-and-the-idea-that-plant-protein-is-incomplete-is-largely-a-myth/articleshow/136840342.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'A Washington appeals court revived Caldwell’s claims after his Dodge Ram engine failed after purchase. Caldwell said Camp Automotive dismissed the oil smell and assured him it could tow safely. Engine failure during travel prompted Caldwell’s lawsuit against Camp over alleged misrepresentation and inspection disclosures. Judges found disputes over ...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-washington-man-paid-33127-for-a-used-2013-dodge-ram-in-2022-after-staff-called-a-burning-oil-smell-nothing-to-worry-about-the-engine-failed-a-week-later-mid-move-and-a-court-has-revived-his-case/articleshow/136896471.cms'
     },
     {
-      'title': 'California goat\'s six-day hunger strike ends within 20 minutes of reuniting with donkey friend',
+      'title': 'Could Rome\'s prized silphium still exist? A giant fennel in Turkey revives an ancient mystery',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'A California goat stopped eating for six days after being separated from a donkey he had lived with for 10 years. Rescuers struggled to get him to eat until they reunited the pair. Within 20 minutes of seeing his companion again, the goat started eating, prompting the sanctuary to keep them together permanently.',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-goat-and-a-donkey-spent-at-least-10-years-together-in-california-before-rescuers-sent-them-to-separate-sanctuaries-the-goat-refused-food-for-six-days-and-began-eating-again-within-20-minutes-of-their-reunion/articleshow/136846925.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'A botanical mystery surrounds silphium, prized by Greeks and Romans as food, medicine, perfume, and livestock feed. Its valuable Libyan resin, combined with grazing and environmental change, may have strained wild populations. Romans placed its disappearance in the first century CE, though local use may have continued into the fifth. Turkey’s Ferul...',
+      'source_url': 'https://timesofindia.indiatimes.com/science/archaeology/a-plant-so-prized-by-the-romans-that-julius-caesar-reportedly-kept-it-in-the-treasury-and-nero-owned-the-last-stalk-may-not-be-extinct-after-all-as-a-giant-fennel-in-turkey-resembles-ancient-pictures-of-it/articleshow/136891460.cms'
     },
     {
-      'title': '14-year-old Indian-origin tennis player Isha Manchala makes history with Wimbledon title and Florida double sweep',
+      'title': 'Rescued sea otter Rey becomes surrogate mother to orphaned pup Sunny',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'At 14, Isha Manchala won Wimbledon’s 14-and-under singles title and the Orange Bowl’s 16-and-under crown. She beat Ukraine’s Mariia Kocherzhenko in a deciding match tiebreak after preparing for grass courts with no previous experience. In Florida, she defeated Olivia Lin in singles and teamed with Nadia Poznick to win doubles. Backed by her family ...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/meet-isha-manchala-the-14-year-old-indian-origin-tennis-player-from-south-carolina-who-became-the-first-american-to-win-wimbledons-under-14-singles-title-and-has-now-swept-two-under-16-titles-in-florida/articleshow/136827619.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'Rescuers found Sunny on Asilomar Beach in February 2026, when she was just two weeks old. After treatment in Monterey, she was transferred to Long Beach, where staff paired her with Rey. Rey groomed and cuddled the pup, helping her rest, explore and practise foraging. The programme taught orphaned pups survival skills through surrogate otter mother...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-sea-otter-rescued-as-a-pup-had-never-been-a-mother-before-an-aquarium-introduced-her-to-an-orphan-found-alone-on-a-california-beach-in-2026-rey-now-grooms-cuddles-and-teaches-baby-sunny-as-her-surrogate-mother/articleshow/136853182.cms'
     },
     {
-      'title': 'Indian-origin student wins congressional app contest with voice-controlled smart-home AI safeguards',
+      'title': 'Son claimed he was father\'s only heir; Texas court revives challenge to granddaughter\'s copy of will',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Eleventh-grade student Akshobh Karthik won the 2026 Congressional App Challenge with VoiceShield, a voice-controlled smart-home app designed to let users manage devices while limiting assistant’s authority. Lieu said Karthik took first place among 40 entries submitted by 47 students. Crystal Gu placed second, and Alexander Tymchuk finished third. V...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/an-indian-origin-high-school-student-in-california-designed-an-app-that-lets-people-control-smart-home-devices-by-voice-while-limiting-what-ai-can-do-his-invention-has-won-a-us-congressional-district-contest/articleshow/136817509.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'An appeals court in Texas has revived Isaiah Wheatfall’s challenge to a copy of his father’s will submitted by his granddaughter, Theresa. Isaiah had claimed he was the sole heir, while Theresa relied on a 2009 will and was appointed administrator. Although probate court admitted the copy, it did not resolve Isaiah’s separate challenge. The case no...',
+      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-texas-man-claimed-to-be-his-fathers-only-surviving-heir-when-he-died-in-2018-but-his-fathers-granddaughter-submitted-a-copy-of-a-2009-will-eight-years-after-the-death-judges-have-revived-his-challenge/articleshow/136895757.cms'
     },
     {
-      'title': 'A Quebec mansion built for NHL star Simon Gagné in 2008 was bought by new owners in 2013 and remodelled with a stone exterior, pool and outdoor kitchen; the lakeside home is now listed for C\$9.75 million',
+      'title': 'Asansol mine blast: TMC seeks answers from minister, says ‘courtesy note’ isn’t enough',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Simon Gagné’s Quebec mansion, originally built in 2008, has returned to the market at C\$9.75 million. Since its 2013 sale, owners have upgraded the estate with stonework, a pool, kitchen and garage. Set on 1.38 acres in Lac-Beauport near Quebec City, it offers lake-view living spaces, a grand foyer, principal suite, gym, bar, screening room, wine c...',
-      'source_url': 'https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'At least 64 workers entered the mine for the second shift on December 13 when an explosion suspected to have been triggered by a methane build-up took place',
+      'source_url': 'https://www.hindustantimes.com/india-news/asansol-mine-blast-tmc-seeks-answers-from-minister-says-courtesy-note-isn-t-enough-101797831075207.html'
     },
     {
-      'title': 'Tennessee family wins \$50,000 jury award after Halloween crash; insurer must pay remaining \$25,000',
+      'title': 'Bengal CM Suvendu Adhikari’s father hospitalised in Kolkata after falling ill at home',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'A Tennessee appeals court upheld a \$25,000 award to a family whose car was rear-ended twice at a Memphis traffic signal after Halloween celebrations in 2021. Another motorist had taken \$25,000 from the at-fault driver, leaving that amount available under his policy. The jury awarded each of five family members \$10,000, and the appeals panel rejecte...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-tennessee-couple-pursued-their-own-insurer-after-settling-with-the-driver-who-hit-their-car-for-25000-a-jury-awarded-their-family-50000-in-total-damages-and-appeals-judges-upheld-the-resulting-25000-judgment/articleshow/136821908.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'The 85-year-old is receiving intensive care for breathing difficulties and is reported to be stable.',
+      'source_url': 'https://www.hindustantimes.com/india-news/bengal-cm-suvendu-adhikari-s-father-sisir-adhikari-hospitalised-in-kolkata-after-falling-ill-at-home-101797830098564.html'
     },
     {
-      'title': 'Conservationists removed the weir built across a Bradford stream, fish spotted moving upstream',
+      'title': '14-year-old student among 2 injured after woman in a speeding car hit them in Delhi\'s Vikaspuri',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Conservationists removed a weir from Bradford’s Pitty Beck, reopening a route fish had been unable to use for more than 20 years. Within an hour, fish were seen swimming upstream. The Better Becks project also added a bypass channel, wetland habitat, floodplain hollows, lowered banks and leaky dams to store rainwater, slow flows, support wildlife a...',
-      'source_url': 'https://timesofindia.indiatimes.com/science/wildlife/a-weir-built-across-a-stream-in-bradford-in-2005-obstructed-the-movement-of-fish-for-more-than-two-decades-when-conservationists-finally-removed-the-concrete-barrier-fish-were-spotted-moving-upstream-within-an-hour/articleshow/136819307.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'An FIR under sections 281 (rash driving or riding) and 125(b) (causing grievous hurt by an act endangering life or personal safety). has been registered.',
+      'source_url': 'https://www.hindustantimes.com/india-news/14yearold-student-among-2-injured-after-woman-in-a-speeding-car-hit-them-in-delhis-vikaspuri-101797829831534.html'
     },
     {
-      'title': 'Miami Beach hotel wins appeal against road closures without county approval',
+      'title': '2 tankers attacked near Yemen and Iraq; all 21 Indian seafarers safe, says shipping minister Sonowal',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'After permits expired, Miami Beach continued closing Ocean Drive, leading Clevelander owners to sue, saying closures disrupted hotel guests’ access and business at their 10th Street hotel. Trial judges found the owners claimed harms distinct from the public’s inconvenience. An appeals court ruled the city lacked authority to restrict Ocean Drive wi...',
-      'source_url': 'https://timesofindia.indiatimes.com/world/us/a-miami-beach-hotel-challenged-road-closures-introduced-during-the-pandemic-arguing-they-disrupted-access-to-its-property-appeals-judges-have-upheld-a-ban-on-the-city-closing-ten-blocks-without-county-approval/articleshow/136821936.cms'
+      'date': 'Dec 21, 2026',
+      'summary': 'India’s shipping minister said all crew members were safe, with no casualties reported.',
+      'source_url': 'https://www.hindustantimes.com/india-news/2-tankers-attacked-near-yemen-and-iraq-all-21-indian-seafarers-safe-says-shipping-minister-sonowal-101797829525162.html'
     },
     {
-      'title': 'Bengal mine blast: Rescue teams inches closer to pockets where remaining miners could be trapped',
+      'title': 'PM Modi takes ‘naraaz phupha’ jibe at Opposition ahead of Parliament winter session',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'In all, 42 persons have been confirmed dead so far. While 34 bodies have been recovered, 8 could not be brought out.',
-      'source_url': 'https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'In his address, the PM urged smooth proceedings so that even the “angry uncles” in the Parliament leave with a smile.',
+      'source_url': 'https://www.hindustantimes.com/india-news/pm-modi-takes-naraaz-phupha-jibe-at-opposition-ahead-of-parliament-winter-session-101797829788813.html'
     },
     {
-      'title': 'Delhi water supply to be hit for 3 days from today; Mayur Vihar, Palam among affected areas',
+      'title': 'Govt launches search for five bird species ‘missing’ from Indian wild for decades',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Delhi Jal Board said water supply will be hit on December 19, 21 and 22 due to annual flushing of underground reservoirs and booster pumping stations in Delhi.',
-      'source_url': 'https://www.hindustantimes.com/india-news/delhi-water-supply-to-be-hit-for-3-days-from-today-mayur-vihar-palam-among-affected-areas-101797653596498.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The initiative will bring together conservationists, ornithologists, naturalists to pool field observations and knowledge in the hope of locating the species',
+      'source_url': 'https://www.hindustantimes.com/india-news/govt-launches-search-for-five-bird-species-missing-from-indian-wild-for-decades-101797829934063.html'
     },
     {
-      'title': 'Anbumani urges TN to scrap digital survey, opt for physical inspection of delta crop loss',
+      'title': 'Rahul Gandhi gives adjournment notice on Adivasi rights',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Anbumani urges TN to scrap digital survey, opt for physical inspection of delta crop loss',
-      'source_url': 'https://www.hindustantimes.com/india-news/anbumani-urges-tn-to-scrap-digital-survey-opt-for-physical-inspection-of-delta-crop-loss-101797655653761.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Rahul Gandhi cited the recent protests in Chhattisgarh and continuing agitations in other states, saying these reflected growing anger among tribal communities.',
+      'source_url': 'https://www.hindustantimes.com/india-news/rahul-gandhi-gives-adjournment-notice-on-adivasi-rights-unusual-move-for-lop-101797829625875.html'
     },
     {
-      'title': 'Bihar shootout: Three killed in clash between rival gangs in Vaishali district',
+      'title': 'Six-year-old girl among 4 killed in tipper-auto collision in Andhra Pradesh\'s Krishna district',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Three men were killed in a shootout at a house in Bihar’s Vaishali district, with police linking the clash to an ongoing turf war between rival gangs.',
-      'source_url': 'https://www.hindustantimes.com/india-news/bihar-shootout-three-killed-in-clash-between-rival-gangs-in-vaishali-district-101797655299805.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'According to the police, several people from Nagayalanka had attended Christmas celebrations in Avanigadda and were returning home in an autorickshaw.',
+      'source_url': 'https://www.hindustantimes.com/india-news/sixyearold-girl-among-4-killed-in-tipper-auto-collision-in-andhra-pradesh-krishna-district-101797828290564.html'
     },
     {
-      'title': 'Prisoner booked for threatening jail official, smashing glass panes in Kerala\'s Kannur',
+      'title': 'Six bills on the agenda on the first day of Parliament’s winter session',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The case includes charges under the Bharatiya Nyaya Sanhita and the Prevention of Damage to Public Property Act.',
-      'source_url': 'https://www.hindustantimes.com/india-news/prisoner-booked-for-threatening-jail-official-smashing-glass-panes-in-keralas-kannur-101797654347139.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The bills on the agenda included one to extend legal protection for unauthorised buildings in Delhi for four more years',
+      'source_url': 'https://www.hindustantimes.com/india-news/six-bills-on-the-agenda-on-the-first-day-of-parliament-s-winter-session-101797828253531.html'
     },
     {
-      'title': 'Maratha quota activist Jarange-Patil resumes hunger strike, says Maharashtra govt failed to keep promises',
+      'title': '\'Politicians don\'t usually write honest books\': Priyanka calls Sonia Gandhi\'s memoir ‘rare\'',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Maratha quota activist Manoj Jarange-Patil has resumed his hunger strike in Beed, demanding Kunbi certificates for Marathas to claim OBC reservation benefits.',
-      'source_url': 'https://www.hindustantimes.com/india-news/maratha-quota-activist-jarange-patil-resumes-hunger-strike-says-maharashtra-govt-failed-to-keep-promises-101797654339872.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Priyanka Gandhi said she wants as many people as possible to read it and that translations into several languages are under way, including Malayalam.',
+      'source_url': 'https://www.hindustantimes.com/india-news/politicians-dont-usually-write-honest-books-priyanka-calls-sonia-gandhis-memoir-rare-101797826084415.html'
     },
     {
-      'title': 'Yogi Adityanath holds caste outreach meetings with Pal, Pasi communities ahead of 2027 UP elections',
+      'title': 'Woman dies after jumping from balcony to escape fire at Gurugram high-rise',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The meetings brought together community representatives and elected leaders, including Union minister SP Singh Baghel, Rajya Sabha MPs and state ministers.',
-      'source_url': 'https://www.hindustantimes.com/politics/yogi-adityanath-holds-caste-outreach-meetings-with-pal-pasi-communities-ahead-of-2027-up-elections-101797652630835.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Fire officials said the incident was reported early morning on Monday at ILD Grand Tower in Sector 37C of Gurugram.',
+      'source_url': 'https://www.hindustantimes.com/india-news/fire-breaks-out-at-gurugram-high-rise-ild-greens-society-sector-37-fire-tenders-rushed-to-spot-haryana-news-101797827699846.html'
     },
     {
-      'title': 'RJD insists on waiting for Lok Sabha record before acting on MPs who allegedly voted for delimitation',
+      'title': 'Kirti Azad’s seat in Lok Sabha changed, Mahua Moitra says ‘too scared to sit next to me’',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Three of the errant MPs -- Misa Bharti, Abhay Kushwaha and Surendra Prasad Yadav -- were served show-cause notices by the RJD on December 3',
-      'source_url': 'https://www.hindustantimes.com/india-news/amid-hush-up-charge-rjd-insists-on-wait-for-lok-sabha-record-for-action-on-mps-who-allegedly-voted-for-delimitation-101797650820047.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Mahua Moitra put out a copy of the Lok Sabha circular on X, saying Kirti Azad was too scared to sit next to her—she sits on Seat 311—and requested a seat change',
+      'source_url': 'https://www.hindustantimes.com/india-news/kirti-azad-s-seat-in-lok-sabha-changed-mahua-moitra-says-scared-to-sit-next-to-me-101797826093011.html'
     },
     {
-      'title': 'Warship, commandos, 36-hour aerial surveillance: How Navy busted drug ship with 4 Pakistanis, drugs worth  ₹1,050 crore',
+      'title': 'Daravit language stir added to Class 8 history books in Bengal, Mamata Banerjee-led Singur movement dropped',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The operation involved INS Ikshak, a P-8I aircraft and Chetak helicopter, alongside Mauritius\' CGS Barracuda and Coast Guard commandos.',
-      'source_url': 'https://www.hindustantimes.com/india-news/warship-commandos-36-hours-aerial-surveillance-how-navy-busted-drug-ship-with-4-pakistanis-drugs-worth-rs-1-050-crore-101797648657584.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The chapter on the Mamata Banerjee-led Singur anti-land acquisition movement, added in 2017 during the TMC-led government, has also been slated to be dropped.',
+      'source_url': 'https://www.hindustantimes.com/india-news/daravit-language-stir-added-to-class-8-history-books-in-bengal-mamata-banerjee-led-singur-movement-dropped-101797821877374.html'
     },
     {
-      'title': 'Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud',
+      'title': 'Keeping up with UP: Can Congress do without regional allies?',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The complaint alleges that Sonia Gandhi\'s name was first included in the electoral rolls in 1980, deleted in 1982 and subsequently restored in 1983.',
-      'source_url': 'https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Congress cannot win on its own against the BJP in states like Uttar Pradesh or afford to alienate some of its allies',
+      'source_url': 'https://www.hindustantimes.com/india-news/keeping-up-with-up-can-congress-do-without-regional-allies-101797825793766.html'
     },
     {
-      'title': 'Scientifically Speaking: Does air pollution make antibiotic resistance worse?',
+      'title': 'Asola-Bhatti sanctuary to get electric golf carts as Delhi moves towards cleaner tourism in forest areas',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Air pollution may be fuelling antibiotic resistance, with research linking higher PM2.5 levels to a rise in drug-resistant bacteria in India.',
-      'source_url': 'https://www.hindustantimes.com/india-news/scientifically-speaking-does-air-pollution-make-antibiotic-resistance-worse-101797649178790.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The carts will be available for eight hours a day, six days a week, according to Delhi forest department officials.',
+      'source_url': 'https://www.hindustantimes.com/india-news/asolabhatti-sanctuary-to-get-electric-golf-carts-as-delhi-moves-towards-cleaner-tourism-in-forest-areas-101797824736600.html'
     },
     {
-      'title': 'Delhi court grants Chaitanyananda bail in sexual harassment case, bars him from campus',
+      'title': 'Delhi govt likely to bring new law aimed at rehabilitation of jail inmates',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Chaitanyananda had been in custody since September 2025 in a case involving allegations of sexual harassment of female students at a Vasant Kunj institute.',
-      'source_url': 'https://www.hindustantimes.com/india-news/delhi-court-grants-chaitanyananda-bail-in-sexual-harassment-case-bars-him-from-campus-101797648758650.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The proposed Delhi Prisons and Correctional Services Bill, 2026 is likely to be tabled in the ongoing session of the Delhi Assembly',
+      'source_url': 'https://www.hindustantimes.com/india-news/delhi-govt-likely-to-bring-new-law-aimed-at-rehabilitation-of-jail-inmates-101797825132552.html'
     },
     {
-      'title': 'A pregnant wife’s wait, a mother’s relief: Families on edge amid Bengal coal mine rescue',
+      'title': 'LJP\'s Marathwada divisional president shot dead in Maharashtra\'s Beed',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The scale of the tragedy has grown with every passing day. Six more bodies were located inside the mine on Friday, taking the number of bodies found to 42.',
-      'source_url': 'https://www.hindustantimes.com/india-news/a-pregnant-wife-s-wait-mother-s-relief-stories-of-loss-hope-emerge-as-families-await-rescue-at-bengal-coal-mine-101797647331888.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The incident occurred around 10.30 pm on Sunday in Ambajogai city, and the motive is not yet clear.',
+      'source_url': 'https://www.hindustantimes.com/india-news/ljps-marathwada-divisional-president-shot-dead-in-maharashtras-beed-101797823536208.html'
     },
     {
-      'title': 'From ‘kulhad’ to calculations: Ayodhya’s cup overflows with poll possibilities',
+      'title': 'Bengal coal mine blast LIVE: Families of missing miners clash with police, demand updates on trapped workers',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The BJP\'s lead in Ayodhya Sadar narrowed from 50,440 votes in 2017 to 19,990 in 2022, before falling to 4,667 in the 2024 Lok Sabha election.',
-      'source_url': 'https://www.hindustantimes.com/cities/lucknow-news/from-kulhad-to-calculations-ayodhya-s-cup-overflows-with-poll-possibilities-101797625108664.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Bengal coal mine blast LIVE: Relatives of miners trapped in Chinakuri No. 3 coal mine have alleged negligence and delays in rescue efforts, demanding their safe recovery. PM Narendra Modi reviewed rescue efforts during the second day of the BJP National Executive meeting on Sunday. ',
+      'source_url': 'https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-asansol-chinakuri-mine-rescue-operation-death-toll-trapped-miners-army-ndrf-news-101797821638175.html'
     },
     {
-      'title': 'Congress’s income, spending dipped after 2024 LS polls: Data',
+      'title': '‘Plug loopholes’: JD(U) chief Sanjay Jha calls for a more rigorous Bihar prohibition law',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The reported income and spending of the Congress declined compared to 2024-25 in 2025-26, which was the first financial year after the 2024 Lok Sabha elections',
-      'source_url': 'https://www.hindustantimes.com/india-news/congresss-income-spending-dipped-after-2024-ls-polls-data-101797623070661.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Sanjay Kumar Jha noted that the objective behind the ban was positive, and a large number of people had given up drinking after it came into force.',
+      'source_url': 'https://www.hindustantimes.com/india-news/plug-loopholes-jd-u-chief-sanjay-jha-calls-for-a-more-rigorous-bihar-prohibition-law-101797821951358.html'
     },
     {
-      'title': 'No autoplay, algorithmic feeds: Social media restrictions proposed for children',
+      'title': 'ASI begins documentation of Tirumala temple inscriptions in Andhra Pradesh after nearly 100 years',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Obligations under the Digital Personal Data Protection (DPDP) Act, 2023, such as verifiable parental consent, apply from May 13, 2027.',
-      'source_url': 'https://www.hindustantimes.com/india-news/national-commission-for-protection-of-child-rights-new-draft-rules-seek-tighter-controls-on-childrens-access-to-social-media-and-games-101797645849671.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'A 25-member team from the ASI epigraphy branch undertook the task of copying the inscriptions along the southern wall of the temple\'s third prakaram.',
+      'source_url': 'https://www.hindustantimes.com/india-news/asi-begins-documentation-of-tirumala-temple-inscriptions-in-andhra-pradesh-after-nearly-100-years-101797820718909.html'
     },
     {
-      'title': '5 minor Delhi girls run away over love for K-pop; found in Madhya Pradesh',
+      'title': 'BJP resolutions hail Modi over passage of women\'s quota law, trade agreements',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'As big fans of a K-pop group, the girls, aged between 12 and 15, had been trying to reach Mumbai, where they wanted to earn money to fund a trip to South Korea.',
-      'source_url': 'https://www.hindustantimes.com/india-news/5-minor-delhi-girls-run-away-over-love-for-kpop-retrieved-from-madhya-pradesh-101797645849960.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The BJP said the 33% quota for women in Parliament and state assemblies is part of its commitment to women\'s political representation.',
+      'source_url': 'https://www.hindustantimes.com/india-news/bjp-resolutions-hail-modi-over-passage-of-womens-quota-law-trade-agreements-101797820441864.html'
     },
     {
-      'title': 'Priyanka Gandhi to lead Congress seat-sharing talks with SP after Akhilesh reaffirms alliance for UP polls',
+      'title': 'Parliament winter session LIVE updates: PM hails trade deals in customary address, calls it ‘session of celebrations\'',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Priyanka Gandhi, along with Congress general secretary KC Venugopal, has been holding initial discussions with SP leaders over seat-sharing arrangement.',
-      'source_url': 'https://www.hindustantimes.com/india-news/priyanka-gandhi-to-lead-congress-seat-sharing-talks-with-sp-after-akhilesh-reaffirms-alliance-for-up-polls-2027-101797645558778.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Parliament winter session 2026 LIVE updates: With six distinct bills listed across the two Houses, Monday\'s proceedings will mark the beginning of a short session with a packed legislative agenda. Both Houses are scheduled to meet at 11am.',
+      'source_url': 'https://www.hindustantimes.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-corporate-laws-bill-sir-rahul-pm-modi-sitharaman-101797819077514.html'
     },
     {
-      'title': 'Bengal coal mine blast: Rescue teams reach areas where 19 workers feared trapped; 34 of 42 bodies recovered',
+      'title': 'NIA court takes mandatory legal step to start ‘trial in absentia’ against Goldy Brar',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Bengal coal mine blast LIVE: Teams continue search for 19 miners feared trapped for nearly 122 hours as toll climbs to 42. The toll increased after rescuers discovered six additional bodies.',
-      'source_url': 'https://www.hindustantimes.com/india-news/west-bengal-asansol-coal-mine-blast-live-updates-death-tolls-rescue-operation-cm-suvendu-adhikari-families-victim-modi-101797642247278.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'To be sure, the NIA had moved an application under section 356 of Bharatiya Nagarik Suraksha Sanhita (BNSS) seeking trial in absentia against Brar earlier this year',
+      'source_url': 'https://www.hindustantimes.com/india-news/nia-court-takes-mandatory-legal-step-to-start-trial-in-absentia-against-goldy-brar-101797820752027.html'
     },
     {
-      'title': 'Not bound by UGC equity panel\'s interpretation: Supreme Court',
+      'title': 'Telangana youth who went to Moscow feared killed in drone attack after being forced to join Russian army; family seeks Centre\'s help',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'CJI Surya Kant emphasised that the court would independently adjudicate the legal and constitutional issues arising from the equity regulations.',
-      'source_url': 'https://www.hindustantimes.com/india-news/not-bound-by-ugc-equity-panel-interpretation-supreme-court-university-grants-commission-101797643443587.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The family seeks urgent help from the Centre and Telangana government to trace Praneeth and bring home his mortal remains if his death in the war is confirmed.',
+      'source_url': 'https://www.hindustantimes.com/india-news/telangana-youth-who-went-to-moscow-feared-killed-in-drone-attack-after-being-forced-to-join-russian-army-family-seeks-centres-help-101797818282549.html'
     },
     {
-      'title': 'Andhra man accuses partner of abandoning him after forcing him to sell kidney to clear debts',
+      'title': '‘Stampede-like situation’: Event cancelled at Delhi\'s Sunder Nursery due to overcrowding',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Initial probe showed the deal for the kidney transplant was  ₹35 lakh and nearly half went to the hospital where the surgery took place.',
-      'source_url': 'https://www.hindustantimes.com/india-news/andhra-man-accuses-partner-of-abandoning-him-after-forcing-him-to-sell-kidney-to-clear-debts-101797643670857.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The event, scheduled to run until 9:30 pm, was cancelled around 6 pm after overcrowding led to what attendees described as a stampede-like situation.',
+      'source_url': 'https://www.hindustantimes.com/india-news/stampedelike-situation-event-cancelled-at-delhis-sunder-nursery-due-to-overcrowding-101797817761625.html'
     },
     {
-      'title': 'Centre proposes increase in slots for new airlines at busy airports',
+      'title': 'Moderate fog blankets Delhi, visibility drops to 400m; AQI remains ‘very poor’',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The proposal comes amid reports that the Adani group is exploring a move into India’s airline sector.',
-      'source_url': 'https://www.hindustantimes.com/india-news/centre-proposes-increase-in-slots-for-new-airlines-at-busy-airports-101797642940238.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'According to IMD data, visibility at Safdarjung dropped from 1,800 metres at 5:30pm on Sunday to 600m by 11:30pm and improved to 500m at 5:30am',
+      'source_url': 'https://www.hindustantimes.com/india-news/moderate-fog-blankets-delhi-visibility-drops-to-400m-aqi-remains-very-poor-101797819972322.html'
     },
     {
-      'title': 'Weather Bee: It\'s finally winter, but mostly for northern India',
+      'title': 'Wildlife board calls for 73 proposal clearances',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'India’s average minimum temp was 1.2°C above normal in Dec so far, but a recent cold spell has pushed both maximum, minimum temperatures below normal in north',
-      'source_url': 'https://www.hindustantimes.com/india-news/weather-bee-its-finally-winter-but-mostly-for-northern-india-101797614800902.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The Standing Committee of the National Board for Wildlife (SC-NBWL) has recommended clearances for 73 of the 108 proposals it considered at its latest meeting, according to the minutes of the meeting.',
+      'source_url': 'https://www.hindustantimes.com/india-news/wildlife-board-calls-for-73-proposal-clearances-101797793085643.html'
     },
     {
-      'title': '36-hour India-Mauritius joint operation on the Indian Ocean ends with  ₹1,050 crore drug bust',
+      'title': 'Among those missing after Asansol mine blast, many not on ECL’s list of 58',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.&nbsp;',
-      'source_url': 'https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'Akash Sahis, a resident of Chasnala in Dhanbad, has been missing since Sunday after a blast ripped through the Chinakuri-3 mine near Asansol',
+      'source_url': 'https://www.hindustantimes.com/india-news/among-those-missing-after-asansol-mine-blast-many-not-on-ecl-s-list-of-58-101797792786437.html'
     },
     {
-      'title': 'Nagaland expects Centre\'\'s response on RIIN by mid-January: Minister Kenye',
+      'title': 'Two MP cities to join QR code-based ration delivery pilot project from February',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Nagaland expects Centre\'\'s response on RIIN by mid-January: Minister Kenye',
-      'source_url': 'https://www.hindustantimes.com/india-news/nagaland-expects-centre-s-response-on-riin-by-mid-january-minister-kenye-101797620006731.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'From February 1, 2027, Bhopal and Indore will join a pilot project for the Centre’s Public Distribution System (PDS) that allows beneficiaries to use a QR code or digital voucher instead of biometric authentication for getting their subsidised rations, officials said',
+      'source_url': 'https://www.hindustantimes.com/india-news/two-mp-cities-to-join-qr-code-based-ration-delivery-pilot-project-from-february-101797792545611.html'
     },
     {
-      'title': 'Classroom floor caves in mid-lesson at Madhya Pradesh govt school: ‘Felt like an earthquake’ | Video',
+      'title': '1/3rd of India\'s urban growth is outside town limits, reveals WRI study',
       'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The incident took place at the government middle school in Jagmalpur village under Ashta block of Madhya Pradesh\'s Sehore district on Thursday afternoon.',
-      'source_url': 'https://www.hindustantimes.com/india-news/classroom-floor-caves-in-mid-lesson-at-madhya-pradesh-govt-school-felt-like-an-earthquake-video-101797614378411.html'
-    },
-    {
-      'title': '19 still trapped as Bengal coal mine rescue ops resume after hours-long halt',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Rescue work was halted following damage to the ventilation system, which had to be repaired. Six more bodies were recovered by teams on Friday.',
-      'source_url': 'https://www.hindustantimes.com/india-news/19-still-trapped-as-bengal-coal-mine-chinakuri-rescue-ops-resume-after-hours-long-halt-101797610026329.html'
-    },
-    {
-      'title': 'Uttar Pradesh polls likely in 3-4 phases; CEC-led team may visit state after Jan 7 Council election',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'The full ECI team visited Manipur on December 10-11 and Uttarakhand on December 16-17 to review assembly poll preparedness.',
-      'source_url': 'https://www.hindustantimes.com/india-news/up-polls-likely-in-3-4-phases-cec-led-team-may-visit-state-after-jan-7-council-election-101797614683675.html'
-    },
-    {
-      'title': 'Rare ‘Markhor’ goat rescued near LoC in J&K’s Baramulla, to be released in Dachigam Wildlife Sanctuary',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Listed under Schedule I of the Wildlife (Protection) Act, 1972, the wild goat found in Uri\'s Balkote area will be released in Dachigam Wildlife Sanctuary.',
-      'source_url': 'https://www.hindustantimes.com/india-news/rare-markhor-goat-rescued-near-loc-in-j-k-s-baramulla-to-be-released-in-dachigam-wildlife-sanctuary-101797613650656.html'
-    },
-    {
-      'title': 'Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh',
-      'category': 'National News',
-      'date': 'Dec 19, 2026',
-      'summary': 'Goa police arrested Sandip Chauhan in Gwalior over the December 3 shooting outside a Calangute casino, following an alleged  ₹10-crore extortion demand.',
-      'source_url': 'https://www.hindustantimes.com/india-news/goa-casino-firing-36-year-old-man-with-alleged-bishnoi-gang-links-arrested-in-madhya-pradesh-101797614669448.html'
+      'date': 'Dec 21, 2026',
+      'summary': 'The study exposes a widening gap between the physical spread of cities and the administrative systems responsible for planning and servicing them.',
+      'source_url': 'https://www.hindustantimes.com/india-news/13rd-of-urban-growth-outside-town-limits-wri-study-101797792435624.html'
     },
   ];
 }
